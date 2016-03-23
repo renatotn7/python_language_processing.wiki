@@ -1,7 +1,7 @@
 This project has a several subprojects  for language processing 
 
 **Statistics of unknowns words in captions**
-This scripts make statistics of unknowns words in captions 
+ This scripts make statistics of unknowns words in captions and produces a output with csv format
 
 at directory wordsFromCaptions there is the script:
 * wordsStatisticsFromCaptions.py
